@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Tiara's Birthday</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div id="starfield"></div>
+
+    <!-- Audio with Controls and Preload -->
+    <audio id="background-music" loop preload="auto">
+        <source src="song/One Direction - One Thing.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <div class="audio-controls">
+        <button id="play-music" class="btn">Play Music</button>
+        <button id="pause-music" class="btn" style="display: none;">Pause Music</button>
+        <p id="audio-note" style="font-size: 0.8rem; color: #e1bee7;">Click "Play Music" to start the background sound.</p>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Name Input Page -->
+        <div id="name-page" class="page active">
+            <div class="content">
+                <h1>Welcome to Your Birthday</h1>
+                <p>Enter your name</p>
+                <input type="text" id="name-input" placeholder="Your name">
+                <button id="submit-name" class="btn">Next</button>
+            </div>
+        </div>
+
+        <!-- Greeting Page -->
+        <div id="greeting-page" class="page">
+            <div class="content">
+                <div id="confetti-container"></div>
+                <img src="images/hbdara.jpg" alt="Birthday Person" class="birthday-photo">
+                <h1>Happy Birthday, <span id="name-display"></span>!</h1>
+                <p class="birthday-wish">May your day be filled with joy and happiness!</p>
+                <button id="next-to-wish" class="btn">Continue</button>
+            </div>
+        </div>
+
+        <!-- Wish Page -->
+        <div id="wish-page" class="page">
+            <div class="content">
+                <div class="wish-card">
+                    <h1 class="wish-title">To Jay's Girlfriend</h1>
+                    <div class="wish-message">
+                        <p>Hi kak araaa, my love seamalam semesta💖</p>
+                        <p>Happyy bwitrdayyy ka araaa!🥳 Semoga diumur kamu yang sekarang ini semakin banyak hal hal baik yang datang ke kamu ya kak, do'a terbaik untuk kak araku tersayang, kurang-kurangin ya cemburuanmu itu😌 </p>
+                        <p>Love you, mwahhh😘</p>
+                    </div>
+                    <p class="wish-signature">- bluebup</p>
+                    <button id="next-to-game" class="btn">Play Birthday Game</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Page -->
+        <div id="game-page" class="page">
+            <div class="content">
+                <h1>Pop the Birthday Balloons!</h1>
+                <p>Pop at least 5 balloons to continue!</p>
+                <div class="progress">Balloons popped: <span id="pop-count">0</span>/5</div>
+                <div class="game-container" id="balloon-container"></div>
+                <button id="next-to-memory" class="btn" style="display: none;">See Our Memories</button>
+            </div>
+        </div>
+
+        <!-- Memory Lane Page -->
+        <div id="memory-page" class="page">
+            <div class="content">
+                <h1>Our Memory</h1>
+                <div class="memory-container">
+                    <div class="polaroid-frame">
+                        <img id="memory-photo" src="" alt="Memory photo">
+                        <div class="polaroid-caption" id="photo-caption"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
